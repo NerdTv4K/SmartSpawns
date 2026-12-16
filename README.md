@@ -1,6 +1,6 @@
 # Smart Spawns (Cities: Skylines)
 
-Source code of **Smart Spawns**, a Cities: Skylines mod by NerdTV4K.
+Source code of **[Smart Spawns](https://steamcommunity.com/sharedfiles/filedetails/?id=3857041610)**, a Cities: Skylines mod by NerdTV4K.
 
 > The code is published so you can see exactly what the mod does. See [LICENSE](LICENSE) – reading, building for yourself and reporting bugs is welcome; re-uploading the mod or reusing the code requires permission.
 
